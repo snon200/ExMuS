@@ -1,0 +1,8 @@
+exploding enemy.
+touch damage class.
+add dash ability.
+add powerup drops.
+add knife gun. (bleeding effect).
+easter eggs.
+
+//move movement to FixedUpdate

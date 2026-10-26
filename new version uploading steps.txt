@@ -1,0 +1,4 @@
+-when building in unity, in player settings change current game version
+-in gameUpdater vb script, in assembly information and form design change game version, build
+-open setup iss file, compile
+-upload exmus_setup.exe and exmus.apk to dropbox, change version txt file

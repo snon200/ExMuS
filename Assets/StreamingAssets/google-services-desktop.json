@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "705032587068",
+    "firebase_url": "https://exmus-596b8-default-rtdb.firebaseio.com",
+    "project_id": "exmus-596b8",
+    "storage_bucket": "exmus-596b8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705032587068:android:9ddb44fe17ea66d646c039",
+        "android_client_info": {
+          "package_name": "com.snon200.ExMuS"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtD02ULO8IXI-ChHmPR0T9ay4GFK6QZxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
