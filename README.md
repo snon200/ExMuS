@@ -1,6 +1,7 @@
 # ExMuS (ORBLASTER.io)
 
 ![ORBLASTER.io](docs/screenshot.jpg)
+
 Unity source for **ORBLASTER.io**, a 2D arena shooter. Players fight in a top-down arena with weapons, enemies, and online play (including a split-screen mode).
 
 This repository is the game project (folder name `exmus`). The player-facing title is **ORBLASTER.io**.
