@@ -1,6 +1,7 @@
 # ExMuS (ORBLASTER.io)
 
 ![ORBLASTER.io](docs/screenshot.jpg)
+<img width="2400" height="1200" alt="image" src="https://github.com/user-attachments/assets/76b80f18-aa31-4960-814e-3a1ba3f3d6ac" />
 
 Unity source for **ORBLASTER.io**, a 2D arena shooter. Players fight in a top-down arena with weapons, enemies, and online play (including a split-screen mode).
 
@@ -20,6 +21,20 @@ This repository is the game project (folder name `exmus`). The player-facing tit
 - Platforms built from this project have included Android, Windows, and WebGL
 - Networking uses Photon Unity Networking
 - Google Play plugins are included for Android app bundles and in-app updates
+
+## Features
+
+- Online multiplayer
+- PvP and PvE
+- Online Highscore Leaderboard
+- Android and PC cross-play
+- Endless stat and gun upgrades
+- Special abilities
+- Unique monsters
+- Customizable characters
+- Cool music and sound effects
+- Unique visuals
+- Online Chat
 
 ## Open in Unity
 
