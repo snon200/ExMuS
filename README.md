@@ -1,4 +1,4 @@
-# ExMuS (ORBLASTER.io)
+# ORBLASTER.io (ExMuS)
 
 <img width="2400" height="1200" alt="image" src="https://github.com/user-attachments/assets/76b80f18-aa31-4960-814e-3a1ba3f3d6ac" />
 <img width="2400" height="1200" alt="image" src="https://github.com/user-attachments/assets/27c36f63-1b6b-4b68-8689-53c63178ada1" />
@@ -9,7 +9,7 @@ This repository is the game project (folder name `exmus`). The player-facing tit
 
 ## Links
 
-- [ExMuS / ORBLASTER.io on itch.io](https://snon200.itch.io/exmus)
+- [ORBLASTER.io / ExMuS on itch.io](https://snon200.itch.io/exmus)
 - [Snon Apps on Google Play](https://play.google.com/store/apps/dev?id=8134158059265445905) (ORBLASTER.io is published under this developer account)
 
 ## Project
