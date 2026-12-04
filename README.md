@@ -12,16 +12,6 @@ This repository is the game project (folder name `exmus`). The player-facing tit
 - [ORBLASTER.io / ExMuS on itch.io](https://snon200.itch.io/exmus)
 - [Snon Apps on Google Play](https://play.google.com/store/apps/dev?id=8134158059265445905) (ORBLASTER.io is published under this developer account)
 
-## Project
-
-- Engine: Unity 2019.2
-- Company: snonapps
-- Product name: ORBLASTER.io
-- Android application ID: `com.snon200.ExMuS`
-- Platforms built from this project have included Android, Windows, and WebGL
-- Networking uses Photon Unity Networking
-- Google Play plugins are included for Android app bundles and in-app updates
-
 ## Features
 
 - Online multiplayer
@@ -35,6 +25,16 @@ This repository is the game project (folder name `exmus`). The player-facing tit
 - Cool music and sound effects
 - Unique visuals
 - Online Chat
+
+## Project
+
+- Engine: Unity 2019.2
+- Company: snonapps
+- Product name: ORBLASTER.io
+- Android application ID: `com.snon200.ExMuS`
+- Platforms built from this project have included Android, Windows, and WebGL
+- Networking uses Photon Unity Networking
+- Google Play plugins are included for Android app bundles and in-app updates
 
 ## Open in Unity
 
